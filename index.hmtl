@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>America’s National Parks Today</title>
+<style>
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+body {
+  font:18px/1.8 Verdana,Geneva,sans-serif;
+  background:#e6f0df;
+  color:#1d2127;
+}
+header {
+  background:#1f4d2b;
+  color:#fff;
+  text-align:center;
+  padding:80px 20px;
+}
+h1 {
+  font:bold clamp(32px,6vw,56px)/1.2 Georgia,serif;
+}
+main {
+  max-width:860px;
+  margin:auto;
+  padding:16px;
+}
+section {
+  background:#fff;
+  padding:26px;
+  margin:20px 0;
+}
+h2 {
+  font-family:Georgia,serif;
+  color:#2d6a3e;
+  line-height:1.3;
+  margin-bottom:10px;
+}
+h3 {
+  margin:14px 0 6px;
+}
+p {
+  margin-bottom:12px;
+}
+ul {
+  margin:0 0 12px 22px;
+}
+dt {
+  font-weight:bold;
+  color:#2d6a3e;
+}
+dd {
+  margin-bottom:10px;
+}
+figure {
+  margin:12px 0;
+}
+img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+figcaption {
+  font-size:14px;
+  text-align:center;
+  padding-top:6px;
+}
+table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:16px;
+}
+th,td {
+  text-align:left;
+  padding:10px;
+  border:1px solid #ccc;
+}
+th {
+  background:#2d6a3e;
+  color:#fff;
+}
+.scroll {
+  overflow-x:auto;
+}
+footer {
+  background:#1f4d2b;
+  color:#fff;
+  text-align:center;
+  padding:30px 20px;
+  font-size:15px;
+}
+footer a {
+  color:#fff;
+}
+section {
+  border-radius: 24px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>America’s National Parks Today</h1>
+<p>Valleys, canyons and wild places worth knowing</p>
+</header>
+<main>
+<section>
+<h2>Quick facts</h2>
+<ul>
+<li>The National Park Service was created in 1916.</li>
+<li>It looks after more than 400 sites, over 60 of them titled national parks.</li>
+<li>Yellowstone, established in 1872, was the first.</li>
+</ul>
+</section>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg?width=1200"
+     alt="Yosemite Valley from Tunnel View">
+<figcaption>Yosemite Valley from Tunnel View.
+<a href="https://commons.wikimedia.org/wiki/File:Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg">Image source and licence</a></figcaption>
+</figure>
+<section>
+<h2>Yosemite, California</h2>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Half_Dome_from_Glacier_Point%2C_Yosemite_NP_-_Diliff.jpg?width=1200"
+     alt="Half Dome seen from Glacier Point">
+<figcaption>Half Dome seen from Glacier Point.
+<a href="https://commons.wikimedia.org/wiki/File:Half_Dome_from_Glacier_Point%2C_Yosemite_NP_-_Diliff.jpg">Image source and licence</a></figcaption>
+</figure>
+<p>Granite cliffs, waterfalls and giant sequoias make Yosemite one of the best loved parks.</p>
+<ul>
+<li>El Capitan draws skilled climbers</li>
+<li>Waterfalls are usually strongest in spring</li>
+<li>Some entry periods may need reservations</li>
+</ul>
+</section>
+<section>
+<h2>Grand Canyon, Arizona</h2>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/USA_09815_Grand_Canyon_Luca_Galuzzi_2007.jpg?width=1200"
+     alt="The Grand Canyon from the South Rim">
+<figcaption>The Grand Canyon from the South Rim.
+<a href="https://commons.wikimedia.org/wiki/File:USA_09815_Grand_Canyon_Luca_Galuzzi_2007.jpg">Image source and licence</a></figcaption>
+</figure>
+<p>About a mile deep, the canyon shows layer upon layer of ancient rock.</p>
+<ul>
+<li>The South Rim is open all year</li>
+<li>The North Rim has a shorter season</li>
+<li>Hiking down is easier than climbing back</li>
+</ul>
+</section>
+<!-- Google ad code slot -->
+<div></div>
+<section>
+<h2>Great Smoky Mountains</h2>
+<p>On the Tennessee and North Carolina border, misty ridges and thick forest make this a very popular park.</p>
+<ul>
+<li>Spring wildflowers</li>
+<li>Autumn color</li>
+<li>Historic log cabins</li>
+</ul>
+</section>
+<section>
+<h2>Zion and Acadia</h2>
+<p>Zion in Utah has tall red walls. Acadia in Maine joins rocky coast with mountain views.</p>
+<ul>
+<li>Shuttle buses ease traffic in Zion</li>
+<li>Acadia has old carriage roads for walking and cycling</li>
+</ul>
+</section>
+<!-- Google ad code slot -->
+<div></div>
+<section>
+<h2>Visiting with care</h2>
+<p>Parks protect living places, so every visitor matters.</p>
+<ul>
+<li>Stay on marked trails</li>
+<li>Never feed wildlife</li>
+<li>Carry water and take your rubbish with you</li>
+</ul>
+</section>
+<section>
+<h2>At a glance</h2>
+<div class="scroll">
+<table>
+<tr><th>Park</th><th>State</th><th>Known for</th></tr>
+<tr><td>Yosemite</td><td>California</td><td>Granite and waterfalls</td></tr>
+<tr><td>Grand Canyon</td><td>Arizona</td><td>Vast canyon</td></tr>
+<tr><td>Zion</td><td>Utah</td><td>Red cliffs</td></tr>
+<tr><td>Acadia</td><td>Maine</td><td>Rocky coast</td></tr>
+</table>
+</div>
+</section>
+<section>
+<h2>Questions readers ask</h2>
+<dl>
+<dt>When is the best time to go?</dt>
+<dd>It depends on the park. Spring and autumn are often milder and less crowded.</dd>
+<dt>Can I take my dog?</dt>
+<dd>Rules are often strict about trails, so check the park’s own page.</dd>
+</dl>
+</section>
+<section>
+<h2>Disclaimer</h2>
+<p>General information only. Rules, fees and figures change, so check official sources before making plans. Images are credited through their source links.</p>
+</section>
+</main>
+<footer>
+<p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a></p>
+</footer>
+</body>
+</html>
